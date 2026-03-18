@@ -355,6 +355,44 @@ body {
   color: var(--success);
 }
 
+/* ===== Schema Validation Errors ===== */
+.schema-errors {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.schema-error-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.schema-error-icon {
+  color: var(--error);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.schema-path {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-hover);
+  flex-shrink: 0;
+}
+
+.schema-error-msg {
+  color: var(--text-secondary);
+}
+
 /* ===== Footer ===== */
 .footer {
   text-align: center;
